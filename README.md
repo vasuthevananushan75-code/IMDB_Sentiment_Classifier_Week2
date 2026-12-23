@@ -1,64 +1,120 @@
-# IMDB Sentiment Classifier - Week 2
+# 
 
-## Project Overview
-An improved IMDB Movie Review Sentiment Classifier using TF-IDF and machine learning.
+# \# IMDB Sentiment Classifier - Week 2
 
-This repository includes both Week 1 and Week 2 development.
+# 
 
-## Week 1 - Baseline Model
-- Text preprocessing
-- CountVectorizer
-- Logistic Regression
-- Test Accuracy: 87.55%
+# \## Project Overview
 
-## Week 2 - Improved Model
-- TF-IDF Unigrams
-- TF-IDF Bigrams
-- Logistic Regression
-- Multinomial Naive Bayes
-- Precision, Recall and F1 Score
-- Confusion Matrix
-- Top Positive and Negative Words
-- Five Incorrect Prediction Analysis
+# An improved movie review sentiment classifier using TF-IDF and Machine Learning.
 
-## Model Comparison
+# 
 
-| Model | Accuracy |
-|---|---:|
-| TF-IDF + Logistic Regression | 90.07% |
-| TF-IDF + Bigrams + Logistic Regression | 90.67% |
-| TF-IDF + Multinomial Naive Bayes | 88.09% |
+# \## Week 2 Features
 
-## Best Model
-TF-IDF Unigrams + Bigrams + Logistic Regression
+# \- TF-IDF Unigrams
 
-- Accuracy: 90.67%
-- Precision: 89.83%
-- Recall: 91.88%
-- F1 Score: 90.85%
+# \- TF-IDF Bigrams
 
-## Technologies
-Python, Pandas, Scikit-learn, Matplotlib, Seaborn, Joblib.
+# \- Logistic Regression
 
-## How to Run
+# \- Multinomial Naive Bayes
 
-Install dependencies:
+# \- Model comparison
 
-pip install -r requirements.txt
+# \- Precision, Recall and F1 Score
 
-Run Week 1:
+# \- Confusion Matrix
 
-python sentiment_classifier.py
+# \- Top Positive and Negative Words
 
-Run Week 2:
+# \- Saved Machine Learning Pipeline
 
-python week2_sentiment.py
+# 
 
-## Dataset
-IMDB Dataset of 50K Movie Reviews.
+# \## Model Comparison
 
-Dataset source:
-https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews
+# 
 
-## Internship
-SkillMe Remote Machine Learning Internship - Week 1 and Week 2.
+# | Model | Accuracy |
+
+# |---|---:|
+
+# | TF-IDF + Logistic Regression | 90.07% |
+
+# | TF-IDF + Bigrams + Logistic Regression | 90.67% |
+
+# | TF-IDF + Multinomial Naive Bayes | 88.09% |
+
+# 
+
+# \## Best Model
+
+# 
+
+# TF-IDF Unigrams + Bigrams + Logistic Regression
+
+# 
+
+# \- Accuracy: 90.67%
+
+# \- Precision: 89.83%
+
+# \- Recall: 91.88%
+
+# \- F1 Score: 90.85%
+
+# 
+
+# \## Technologies
+
+# \- Python
+
+# \- Pandas
+
+# \- Scikit-learn
+
+# \- Matplotlib
+
+# \- Seaborn
+
+# \- Joblib
+
+# 
+
+# \## How to Run
+
+# 
+
+# Install dependencies:
+
+# 
+
+# pip install -r requirements.txt
+
+# 
+
+# Run:
+
+# 
+
+# python week2\_sentiment.py
+
+# 
+
+# \## Dataset
+
+# IMDB Dataset of 50K Movie Reviews.
+
+# 
+
+# https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews
+
+# 
+
+# \## Internship
+
+# SkillMe Machine Learning Internship - Week 2
+
+# 
+
